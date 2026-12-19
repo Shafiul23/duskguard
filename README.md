@@ -1,4 +1,6 @@
-# Duskguard
+# Duskguard · Stage 25
+
+This branch starts from the saved Stage 25 profile and keeps subsequent progress in `duskguard.profile.stage25`. To restore the original snapshot at any time, paste the contents of `stage-25.txt` into the Save panel and select **Restore code**.
 
 A side-scrolling tower defence game built with JavaScript, HTML Canvas and Web Audio.
 
